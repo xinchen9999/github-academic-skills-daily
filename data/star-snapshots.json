@@ -23,6 +23,30 @@
         "kael-odin/awesome-academic-research-skills": 301,
         "franklee16/academic-research-skills": 252
       }
+    },
+    "2026-12-04": {
+      "captured_at": "2026-12-04T08:53:39+08:00",
+      "repositories": {
+        "mvanhorn/last30days-skill": 80226,
+        "Imbad0202/academic-research-skills": 59560,
+        "K-Dense-AI/scientific-agent-skills": 59465,
+        "wanshuiyin/Auto-claude-code-research-in-sleep": 20374,
+        "Imbad0202/academic-research-skills-codex": 15430,
+        "Orchestra-Research/AI-Research-SKILLs": 14997,
+        "AIScientists-Dev/academic-humanizer": 7101,
+        "zLanqing/codex-claude-academic-skills": 6486,
+        "aipoch/open-science": 5530,
+        "brycewang-stanford/Auto-Empirical-Research-Skills": 5429,
+        "openags/paper-search-mcp": 3259,
+        "HughYau/AcademicForge": 2682,
+        "Kiterlin/anti-defensive-writing": 2557,
+        "LeonChaoX/qinyan-academic-skills": 1090,
+        "hanlulong/awesome-ai-for-economists": 738,
+        "WenyuChiou/academic-writing-skills": 537,
+        "tizzy916/humanities-writing-companion": 512,
+        "modelscope/Awesome-Vibe-Research": 481,
+        "kael-odin/awesome-academic-research-skills": 308
+      }
     }
   }
 }
