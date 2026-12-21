@@ -1,32 +1,5 @@
 {
   "snapshots": {
-    "2026-12-19": {
-      "captured_at": "2026-12-19T12:54:29+08:00",
-      "repositories": {
-        "mvanhorn/last30days-skill": 85712,
-        "Imbad0202/academic-research-skills": 61128,
-        "K-Dense-AI/scientific-agent-skills": 60950,
-        "wanshuiyin/Auto-claude-code-research-in-sleep": 21051,
-        "Imbad0202/academic-research-skills-codex": 15930,
-        "Orchestra-Research/AI-Research-SKILLs": 15314,
-        "AIScientists-Dev/academic-humanizer": 7764,
-        "zLanqing/codex-claude-academic-skills": 6789,
-        "brycewang-stanford/Auto-Empirical-Research-Skills": 5634,
-        "aipoch/open-science": 4042,
-        "openags/paper-search-mcp": 3342,
-        "HughYau/AcademicForge": 2700,
-        "Kiterlin/anti-defensive-writing": 2672,
-        "LeonChaoX/qinyan-academic-skills": 1109,
-        "WenyuChiou/academic-writing-skills": 787,
-        "hanlulong/awesome-ai-for-economists": 754,
-        "tizzy916/humanities-writing-companion": 545,
-        "modelscope/Awesome-Vibe-Research": 486,
-        "kael-odin/awesome-academic-research-skills": 382,
-        "Rimagination/good-story": 316,
-        "O0000-code/paper-search-pro": 301,
-        "KalarisLabs/research-agent-skills": 296
-      }
-    },
     "2026-12-20": {
       "captured_at": "2026-12-20T12:43:23+08:00",
       "repositories": {
@@ -51,6 +24,32 @@
         "Rimagination/good-story": 318,
         "O0000-code/paper-search-pro": 302,
         "KalarisLabs/research-agent-skills": 300
+      }
+    },
+    "2026-12-21": {
+      "captured_at": "2026-12-21T13:14:08+08:00",
+      "repositories": {
+        "Imbad0202/academic-research-skills": 61326,
+        "K-Dense-AI/scientific-agent-skills": 61135,
+        "wanshuiyin/Auto-claude-code-research-in-sleep": 21109,
+        "Imbad0202/academic-research-skills-codex": 15986,
+        "Orchestra-Research/AI-Research-SKILLs": 15340,
+        "AIScientists-Dev/academic-humanizer": 7843,
+        "zLanqing/codex-claude-academic-skills": 6829,
+        "brycewang-stanford/Auto-Empirical-Research-Skills": 5659,
+        "aipoch/open-science": 4049,
+        "openags/paper-search-mcp": 3347,
+        "Kiterlin/anti-defensive-writing": 2717,
+        "HughYau/AcademicForge": 2700,
+        "LeonChaoX/qinyan-academic-skills": 1111,
+        "WenyuChiou/academic-writing-skills": 805,
+        "hanlulong/awesome-ai-for-economists": 755,
+        "tizzy916/humanities-writing-companion": 546,
+        "modelscope/Awesome-Vibe-Research": 487,
+        "kael-odin/awesome-academic-research-skills": 398,
+        "Rimagination/good-story": 325,
+        "KalarisLabs/research-agent-skills": 307,
+        "O0000-code/paper-search-pro": 303
       }
     }
   }
